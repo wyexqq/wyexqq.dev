@@ -1760,10 +1760,6 @@ em {
   background: radial-gradient(circle at 25% 15%, #ffd1ea 0%, #e2559d 45%, #3d0a24 100%);
 }
 
-.project__art--red {
-  background: radial-gradient(circle at 25% 15%, #ffb4a1 0%, #d9452b 45%, #3a0c05 100%);
-}
-
 .project {
   cursor: pointer;
 }
