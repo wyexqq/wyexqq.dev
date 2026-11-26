@@ -1,0 +1,532 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>wyexqq — разработка под ключ</title>
+  <meta name="description" content="Telegram-боты, парсеры, сайты и приложения для Android, iOS и Windows. Разработка под ключ — от идеи до релиза и поддержки.">
+  <meta name="theme-color" content="#050506">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="wyexqq — разработка под ключ">
+  <meta property="og:description" content="Боты, парсеры, сайты и приложения для любой платформы. Пишите в Telegram: @wyexqq">
+  <meta property="og:url" content="https://wyexqq.dev/">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://wyexqq.dev/">
+  <link rel="icon" href="favicon.png?v=4" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Inter+Tight:wght@300;400;500;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css?v=14">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+  <div class="loader" aria-hidden="true">
+    <div class="loader__word">
+      <span class="loader__letter">w</span><span class="loader__letter">y</span><span class="loader__letter">e</span><span class="loader__letter">x</span><span class="loader__letter">q</span><span class="loader__letter">q</span>
+    </div>
+    <div class="loader__bar"></div>
+  </div>
+
+  <div class="page-progress" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="nav">
+    <div class="nav__inner">
+      <a class="nav__logo" href="#top" aria-label="wyexqq — наверх">
+        <img class="nav__mark" src="avatar.jpg?v=4" alt="" width="32" height="32">
+        <span>wyexqq</span>
+      </a>
+      <nav class="nav__links" aria-label="Разделы">
+        <a href="#services">Услуги</a>
+        <a href="#platforms">Платформы</a>
+        <a href="#stack">Стек</a>
+        <a href="#projects">Проекты</a>
+        <a href="#process">Процесс</a>
+      </nav>
+      <div class="nav__actions">
+        <a class="nav__github" href="https://github.com/wyexqq" target="_blank" rel="noopener" aria-label="GitHub wyexqq">
+          <span class="nav__github-avatar">
+            <img src="https://avatars.githubusercontent.com/u/225570383?s=96" alt="" width="28" height="28">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+          </span>
+          <span class="nav__github-label">GitHub</span>
+        </a>
+        <a class="button button--small" href="https://t.me/wyexqq" target="_blank" rel="noopener" data-magnetic="0.25">
+          <svg class="button__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4 3 11l6 2.2M21 4l-3 16-6.5-5.3M21 4 9 13.2m0 0V19l2.5-4.3"/></svg>
+          <span>Написать</span>
+        </a>
+      </div>
+      <button class="nav__burger" type="button" aria-label="Меню" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="menu" id="menu" aria-hidden="true">
+    <nav class="menu__links" aria-label="Разделы">
+      <a href="#services"><small>01</small>Услуги</a>
+      <a href="#platforms"><small>02</small>Платформы</a>
+      <a href="#stack"><small>03</small>Стек</a>
+      <a href="#projects"><small>04</small>Проекты</a>
+      <a href="#process"><small>05</small>Процесс</a>
+    </nav>
+    <div class="menu__footer">
+      <a class="button" href="https://t.me/wyexqq" target="_blank" rel="noopener">
+        <svg class="button__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4 3 11l6 2.2M21 4l-3 16-6.5-5.3M21 4 9 13.2m0 0V19l2.5-4.3"/></svg>
+        <span>@wyexqq</span>
+      </a>
+      <p>Telegram — самый быстрый способ связаться</p>
+    </div>
+  </div>
+
+  <main>
+    <section class="hero" id="top">
+      <canvas class="hero__canvas" aria-hidden="true"></canvas>
+      <div class="hero__vignette" aria-hidden="true"></div>
+      <div class="hero__content">
+        <p class="hero__badge"><span class="hero__badge-dot"></span>Открыт для новых проектов</p>
+        <h1 class="hero__title">
+          <span class="line"><span>Делаю цифровые</span></span>
+          <span class="line"><span>продукты <em>под ключ</em></span></span>
+        </h1>
+        <p class="hero__lead">Telegram-боты, парсеры, сайты и приложения для <strong>Android, iOS и Windows</strong>. Беру задачу целиком — от идеи до релиза и поддержки.</p>
+        <div class="hero__actions">
+          <a class="button" href="https://t.me/wyexqq" target="_blank" rel="noopener" data-magnetic="0.3">
+            <svg class="button__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4 3 11l6 2.2M21 4l-3 16-6.5-5.3M21 4 9 13.2m0 0V19l2.5-4.3"/></svg>
+            <span>Обсудить проект</span>
+          </a>
+          <a class="button button--ghost" href="#services" data-magnetic="0.3"><span>Что я делаю</span></a>
+        </div>
+      </div>
+      <div class="hero__scroll" aria-hidden="true">
+        <span>Листайте</span>
+        <span class="hero__scroll-line"></span>
+      </div>
+    </section>
+
+    <section class="manifesto" aria-label="Подход">
+      <div class="container">
+        <p class="eyebrow">Подход</p>
+        <p class="manifesto__text">Один исполнитель на весь цикл. Я сам проектирую, пишу код, тестирую и выкладываю — поэтому ничего не теряется между подрядчиками, а вы всегда знаете, <em>кто отвечает за результат.</em></p>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container services__head">
+        <div>
+          <p class="eyebrow">Услуги</p>
+          <h2 class="section-title" data-lines><span class="line"><span>Закрываю задачи</span></span><span class="line"><span>любого <em>масштаба</em></span></span></h2>
+        </div>
+        <div class="services__counter" aria-hidden="true">
+          <span class="services__current">01</span>
+          <span class="services__progress"><span class="services__progress-bar"></span></span>
+          <span>09</span>
+        </div>
+      </div>
+
+      <div class="services__viewport">
+        <div class="services__track">
+          <article class="service" data-spotlight>
+            <div class="service__top">
+              <span class="service__index">01</span>
+              <svg class="service__icon" viewBox="0 0 48 48" aria-hidden="true">
+                <path pathLength="1" d="M6 23.5 41 9.5 34.5 39 22.5 30.5 6 23.5Z"/>
+                <path pathLength="1" d="M22.5 30.5 41 9.5"/>
+                <path pathLength="1" class="is-accent" d="M22.5 30.5v8l5-4.5"/>
+              </svg>
+            </div>
+            <div class="service__body">
+              <h3 class="service__title">Telegram-боты</h3>
+              <p class="service__text">Запись клиентов, магазины, оплата, рассылки, админ-панели и Mini Apps. Бот работает круглосуточно и не теряет заявки.</p>
+              <ul class="service__tags"><li>aiogram</li><li>Telethon</li><li>Mini Apps</li><li>Платежи</li></ul>
+            </div>
+          </article>
+
+          <article class="service" data-spotlight>
+            <div class="service__top">
+              <span class="service__index">02</span>
+              <svg class="service__icon" viewBox="0 0 48 48" aria-hidden="true">
+                <rect pathLength="1" x="6" y="8" width="28" height="32" rx="4"/>
+                <path pathLength="1" d="M12 16h16M12 22h16M12 28h9"/>
+                <circle pathLength="1" class="is-accent is-filled" cx="33" cy="31" r="7"/>
+                <path pathLength="1" class="is-accent" d="m38 36 5 5"/>
+              </svg>
+            </div>
+            <div class="service__body">
+              <h3 class="service__title">Парсеры и сбор данных</h3>
+              <p class="service__text">Собираю данные с сайтов, маркетплейсов и карт. Справляюсь с динамическими страницами и защитой от ботов, выгружаю в Excel, Google Таблицы или базу по расписанию.</p>
+              <ul class="service__tags"><li>Playwright</li><li>API</li><li>Антибот</li><li>Расписание</li></ul>
+            </div>
+          </article>
+
+          <article class="service" data-spotlight>
+            <div class="service__top">
+              <span class="service__index">03</span>
+              <svg class="service__icon" viewBox="0 0 48 48" aria-hidden="true">
+                <rect pathLength="1" x="5" y="9" width="38" height="30" rx="4"/>
+                <path pathLength="1" d="M5 17h38"/>
+                <path pathLength="1" class="is-accent" d="M11 25h14M11 31h9"/>
+                <rect pathLength="1" x="30" y="23" width="7" height="10" rx="1.5"/>
+              </svg>
+            </div>
+            <div class="service__body">
+              <h3 class="service__title">Сайты и веб-сервисы</h3>
+              <p class="service__text">Лендинги, личные кабинеты, CRM и сервисы с оплатой. Быстрые, адаптивные и с анимацией — как этот сайт.</p>
+              <ul class="service__tags"><li>React</li><li>Next.js</li><li>SolidJS</li><li>Node.js</li></ul>
+            </div>
+          </article>
+
+          <article class="service" data-spotlight>
+            <div class="service__top">
+              <span class="service__index">04</span>
+              <svg class="service__icon" viewBox="0 0 48 48" aria-hidden="true">
+                <rect pathLength="1" x="13" y="4" width="22" height="40" rx="5"/>
+                <circle pathLength="1" class="is-accent" cx="24" cy="9.5" r="1.6"/>
+                <path pathLength="1" d="M19 38.5h10"/>
+                <path pathLength="1" class="is-accent" d="M18 22.5 22 26.5 30 18.5"/>
+              </svg>
+            </div>
+            <div class="service__body">
+              <h3 class="service__title">Приложения для Android</h3>
+              <p class="service__text">Нативные и кроссплатформенные приложения: от MVP до публикации в Google Play и RuStore.</p>
+              <ul class="service__tags"><li>Kotlin</li><li>Compose</li><li>Flutter</li></ul>
+            </div>
+          </article>
+
+          <article class="service" data-spotlight>
+            <div class="service__top">
+              <span class="service__index">05</span>
+              <svg class="service__icon" viewBox="0 0 48 48" aria-hidden="true">
+                <rect pathLength="1" x="4" y="7" width="27" height="35" rx="4"/>
+                <rect pathLength="1" class="is-accent is-filled" x="25" y="17" width="17" height="27" rx="4.5"/>
+                <path pathLength="1" class="is-accent" d="M31 21h5"/>
+              </svg>
+            </div>
+            <div class="service__body">
+              <h3 class="service__title">Приложения для iOS</h3>
+              <p class="service__text">Приложения для iPhone и iPad: аккуратный интерфейс по гайдлайнам Apple и публикация в App Store.</p>
+              <ul class="service__tags"><li>Swift</li><li>SwiftUI</li><li>React Native</li></ul>
+            </div>
+          </article>
+
+          <article class="service" data-spotlight>
+            <div class="service__top">
+              <span class="service__index">06</span>
+              <svg class="service__icon" viewBox="0 0 48 48" aria-hidden="true">
+                <rect pathLength="1" x="4" y="8" width="30" height="22" rx="3"/>
+                <rect pathLength="1" class="is-accent is-filled" x="14" y="18" width="30" height="22" rx="3"/>
+                <path pathLength="1" class="is-accent" d="M14 24h30"/>
+              </svg>
+            </div>
+            <div class="service__body">
+              <h3 class="service__title">Программы для Windows</h3>
+              <p class="service__text">Десктоп-приложения, утилиты и клиенты: лёгкие и быстрые, с установщиком и автообновлением.</p>
+              <ul class="service__tags"><li>C# / .NET</li><li>WinUI</li><li>Tauri</li><li>Rust</li></ul>
+            </div>
+          </article>
+
+          <article class="service" data-spotlight>
+            <div class="service__top">
+              <span class="service__index">07</span>
+              <svg class="service__icon" viewBox="0 0 48 48" aria-hidden="true">
+                <path pathLength="1" d="M22 6c1.4 8.6 5.4 12.6 14 14-8.6 1.4-12.6 5.4-14 14-1.4-8.6-5.4-12.6-14-14 8.6-1.4 12.6-5.4 14-14Z"/>
+                <path pathLength="1" class="is-accent" d="M37 30c.6 3.6 2.4 5.4 6 6-3.6.6-5.4 2.4-6 6-.6-3.6-2.4-5.4-6-6 3.6-.6 5.4-2.4 6-6Z"/>
+              </svg>
+            </div>
+            <div class="service__body">
+              <h3 class="service__title">Нейросети в продукте</h3>
+              <p class="service__text">Подключаю ChatGPT, Claude и другие модели: ассистенты, боты с ИИ, обработка текстов, документов и картинок.</p>
+              <ul class="service__tags"><li>OpenAI</li><li>Claude API</li><li>RAG</li></ul>
+            </div>
+          </article>
+
+          <article class="service" data-spotlight>
+            <div class="service__top">
+              <span class="service__index">08</span>
+              <svg class="service__icon" viewBox="0 0 48 48" aria-hidden="true">
+                <circle pathLength="1" cx="10" cy="12" r="5"/>
+                <circle pathLength="1" cx="38" cy="12" r="5"/>
+                <circle pathLength="1" class="is-accent" cx="24" cy="38" r="5"/>
+                <path pathLength="1" d="M15 12h18M35.5 16.5 27 33.5M12.5 16.5 21 33.5"/>
+              </svg>
+            </div>
+            <div class="service__body">
+              <h3 class="service__title">Автоматизация и интеграции</h3>
+              <p class="service__text">Связываю сервисы между собой: CRM, таблицы, оплаты, уведомления. Убираю ручную рутину из вашего процесса.</p>
+              <ul class="service__tags"><li>REST</li><li>Вебхуки</li><li>Cloudflare</li><li>Docker</li></ul>
+            </div>
+          </article>
+
+          <a class="service service--cta" href="https://t.me/wyexqq" target="_blank" rel="noopener">
+            <div class="service__top">
+              <span class="service__index">09</span>
+              <span class="service__arrow" aria-hidden="true">↗</span>
+            </div>
+            <div class="service__body">
+              <h3 class="service__title">Нет в списке?</h3>
+              <p class="service__text">Опишите задачу своими словами — предложу решение, сроки и стоимость.</p>
+              <span class="service__link">Написать в Telegram</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="platforms" id="platforms">
+      <div class="container platforms__inner">
+        <div class="platforms__text">
+          <p class="eyebrow">Платформы</p>
+          <h2 class="section-title" data-lines><span class="line"><span>Один разработчик —</span></span><span class="line"><span>любой <em>экран</em></span></span></h2>
+          <ol class="platforms__list">
+            <li class="platforms__item is-active"><span>Android</span><small>Kotlin · Compose · Flutter</small></li>
+            <li class="platforms__item"><span>iOS</span><small>Swift · SwiftUI · React Native</small></li>
+            <li class="platforms__item"><span>Windows</span><small>C# · WinUI · Tauri</small></li>
+            <li class="platforms__item"><span>Web</span><small>TypeScript · React · Next.js</small></li>
+          </ol>
+        </div>
+
+        <div class="platforms__stage" aria-hidden="true">
+          <div class="device">
+            <div class="screen screen--android">
+              <div class="phone-status"><span>9:41</span><span class="phone-status__camera"></span><span class="phone-status__icons"><i></i><i></i><i></i></span></div>
+              <div class="chat-head"><span class="chat-head__avatar"></span><span class="chat-head__name">Студия красоты<small>бот · онлайн</small></span></div>
+              <div class="chat">
+                <p class="bubble bubble--in">Здравствуйте! Выберите услугу</p>
+                <div class="chat__keys"><span>Маникюр</span><span>Педикюр</span><span>Брови</span></div>
+                <p class="bubble bubble--out">Маникюр, пятница 18:00</p>
+                <p class="bubble bubble--in">Готово! Запись подтверждена. Напомню за час до визита.</p>
+              </div>
+              <div class="chat-input"><span>Сообщение</span><i></i></div>
+            </div>
+
+            <div class="screen screen--ios">
+              <div class="phone-status phone-status--ios"><span>9:41</span><span class="phone-status__island"></span><span class="phone-status__icons"><i></i><i></i><i></i></span></div>
+              <p class="ios-title">Сегодня</p>
+              <div class="ios-segment"><span class="is-active">Задачи</span><span>Проекты</span></div>
+              <ul class="ios-list">
+                <li><i class="is-done"></i>Созвон с клиентом<small>10:00</small></li>
+                <li><i class="is-done"></i>Сборка TestFlight<small>12:30</small></li>
+                <li><i></i>Релиз в App Store<small>16:00</small></li>
+                <li><i></i>Ответить на отзывы<small>18:00</small></li>
+              </ul>
+              <div class="ios-tabbar"><i class="is-active"></i><i></i><i></i><i></i></div>
+            </div>
+
+            <div class="screen screen--windows">
+              <div class="win-titlebar"><span>Parser Studio</span><span class="win-titlebar__controls"><i></i><i></i><i></i></span></div>
+              <div class="win-body">
+                <div class="win-sidebar"><span class="is-active">Задачи</span><span>Источники</span><span>Экспорт</span><span>Настройки</span></div>
+                <div class="win-main">
+                  <div class="win-stats">
+                    <div><small>Собрано</small><b>12 480</b></div>
+                    <div><small>Ошибок</small><b>0</b></div>
+                    <div><small>Скорость</small><b>42/с</b></div>
+                  </div>
+                  <div class="win-table">
+                    <p><span>Маркетплейс</span><i style="--progress: 100%"></i></p>
+                    <p><span>Карты</span><i style="--progress: 78%"></i></p>
+                    <p><span>Каталог</span><i style="--progress: 54%"></i></p>
+                    <p><span>Отзывы</span><i style="--progress: 23%"></i></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="screen screen--web">
+              <div class="web-bar"><span class="web-bar__dots"><i></i><i></i><i></i></span><span class="web-bar__url">your-project.ru</span></div>
+              <div class="web-page">
+                <div class="web-hero">
+                  <b>Ваш продукт.<br>Ваши правила.</b>
+                  <span class="web-hero__button">Начать</span>
+                </div>
+                <div class="web-cards"><i></i><i></i><i></i></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stack" id="stack">
+      <div class="container">
+        <header class="section-head section-head--center">
+          <p class="eyebrow">Стек</p>
+          <h2 class="section-title" data-lines><span class="line"><span>Инструменты, которые</span></span><span class="line"><span>закрывают <em>всё</em></span></span></h2>
+        </header>
+      </div>
+      <div class="stack__stage">
+        <div class="orbit-plane">
+          <div class="orbit-system">
+            <div class="orbit-core">
+              <strong class="orbit-core__count">26</strong>
+              <span>технологий<br>в работе</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__row"></div>
+        <div class="marquee__row marquee__row--outline" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section class="projects" id="projects">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Проекты</p>
+          <h2 class="section-title" data-lines><span class="line"><span>Из последних</span></span><span class="line"><span><em>работ</em></span></span></h2>
+        </header>
+        <ul class="projects__list">
+          <li class="project" data-reveal data-href="https://github.com/wyexqq/tg-bot-builder">
+            <span class="project__index">01</span>
+            <div class="project__art project__art--violet" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><rect x="5" y="7" width="15" height="11" rx="3"/><rect x="28" y="7" width="15" height="11" rx="3"/><rect x="16.5" y="30" width="15" height="11" rx="3"/><path d="M12.5 18c0 7 11.5 5 11.5 12M35.5 18c0 7-11.5 5-11.5 12"/></svg>
+            </div>
+            <div class="project__main">
+              <h3 class="project__name">Конструктор Telegram-ботов</h3>
+              <p class="project__text">Среда разработки Telegram-ботов. Можно писать код, можно работать со схемой, и то и другое синхронизируется между собой. Удобно, когда надо сделать простого бота, а тратить много времени не хочется.</p>
+            </div>
+            <span class="project__tags">Electron · React · aiogram</span>
+          </li>
+          <li class="project" data-reveal data-href="https://t.me/flextg_robot">
+            <span class="project__index">02</span>
+            <div class="project__art project__art--blue" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><path d="M24 5 29 18 43 19 32 28 36 42 24 34 12 42 16 28 5 19 19 18Z"/></svg>
+            </div>
+            <div class="project__main">
+              <h3 class="project__name">Flex <a class="project__link" href="https://t.me/flextg_robot" target="_blank" rel="noopener">@flextg_robot</a></h3>
+              <p class="project__text">Единственный на рынке сервис, позволяющий получить доступ к более чем 30 инструментам для автоматизации в Telegram, включая API, авторассылки, встроенный AI-агент и многое другое.</p>
+            </div>
+            <span class="project__tags">Python · Telethon</span>
+          </li>
+          <li class="project" data-reveal data-href="https://github.com/wyexqq/2gis-parser-bot">
+            <span class="project__index">03</span>
+            <div class="project__art project__art--red" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><path d="M24 43s13-12.4 13-23a13 13 0 0 0-26 0c0 10.6 13 23 13 23Z"/><circle cx="24" cy="20" r="5"/></svg>
+            </div>
+            <div class="project__main">
+              <h3 class="project__name">Парсер 2ГИС в Telegram</h3>
+              <p class="project__text">Ищет в 2ГИС компании без сайта по нужным городам и категориям и присылает таблицу Excel с телефонами, Telegram, WhatsApp и VK. Готовая база клиентов, которым можно предложить сайт.</p>
+            </div>
+            <span class="project__tags">Python · Docker</span>
+          </li>
+          <li class="project" data-reveal data-href="https://github.com/wyexqq/avito-parser">
+            <span class="project__index">04</span>
+            <div class="project__art project__art--green" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><path d="M8 12h32l-3 20H11Z"/><path d="M16 12V9a8 8 0 0 1 16 0v3"/><circle cx="18" cy="39" r="2.5"/><circle cx="32" cy="39" r="2.5"/></svg>
+            </div>
+            <div class="project__main">
+              <h3 class="project__name">Парсер Авито</h3>
+              <p class="project__text">Собирает объявления о недвижимости с точным адресом и параметрами. Прокси поддерживаются.</p>
+            </div>
+            <span class="project__tags">Python · FastAPI</span>
+          </li>
+          <li class="project" data-reveal data-href="https://github.com/wyexqq/tarn">
+            <span class="project__index">05</span>
+            <div class="project__art project__art--amber" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><path d="M8 24h3M15 17v14M21 10v28M27 18v12M33 13v22M39 22v4"/></svg>
+            </div>
+            <div class="project__main">
+              <h3 class="project__name">Tarn</h3>
+              <p class="project__text">Приложение для работы со своими нейросетями с возможностью скопировать чаты из Claude Code и Codex.</p>
+            </div>
+            <span class="project__tags">Tauri · Rust · SolidJS</span>
+          </li>
+          <li class="project" data-reveal data-href="https://github.com/wyexqq/orbit">
+            <span class="project__index">06</span>
+            <div class="project__art project__art--pink" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18"/><path d="M19 15h7l4 4v14H19Z"/><circle cx="24" cy="6" r="2.5"/><circle cx="8.5" cy="33" r="2.5"/><circle cx="39.5" cy="33" r="2.5"/></svg>
+            </div>
+            <div class="project__main">
+              <h3 class="project__name">Orbit</h3>
+              <p class="project__text">Меняет формат файла прямо на рабочем столе: зажимаете файл, вокруг появляется кольцо с форматами, отпускаете на нужном. Картинки, видео, звук и документы.</p>
+            </div>
+            <span class="project__tags">C# · WPF</span>
+          </li>
+        </ul>
+      </div>
+      <div class="project-preview" aria-hidden="true">
+        <svg class="project-preview__logo project-preview__logo--github" viewBox="0 0 16 16"><circle cx="8" cy="8" r="8" fill="#fff"/><path fill="#0d1117" transform="translate(2.4 2.4) scale(0.7)" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+        <svg class="project-preview__logo project-preview__logo--telegram" viewBox="0 0 240 240"><defs><linearGradient id="telegram-fill" x1="0.5" y1="0" x2="0.5" y2="1"><stop offset="0" stop-color="#2aabee"/><stop offset="1" stop-color="#229ed9"/></linearGradient></defs><circle cx="120" cy="120" r="120" fill="url(#telegram-fill)"/><path fill="#fff" d="M54.3 118.8c35-15.2 58.3-25.3 70-30.2 33.3-13.9 40.3-16.3 44.8-16.4 1 0 3.2.2 4.7 1.4 1.2 1 1.5 2.3 1.7 3.3s.4 3.1.2 4.7c-1.8 19-9.6 65.1-13.6 86.3-1.7 9-5 12-8.2 12.3-7 .6-12.3-4.6-19-9-10.6-6.9-16.5-11.2-26.8-18-11.9-7.8-4.2-12.1 2.6-19.1 1.8-1.8 32.5-29.8 33.1-32.3.1-.3.1-1.5-.6-2.1-.7-.6-1.7-.4-2.5-.2-1.1.2-17.9 11.4-50.6 33.5-4.8 3.3-9.1 4.9-13 4.8-4.3-.1-12.5-2.4-18.7-4.4-7.5-2.4-13.5-3.7-13-7.9.3-2.2 3.3-4.4 8.9-6.7Z"/></svg>
+      </div>
+    </section>
+
+    <section class="process" id="process">
+      <div class="container">
+        <header class="section-head">
+          <p class="eyebrow">Процесс</p>
+          <h2 class="section-title" data-lines><span class="line"><span>Как мы будем</span></span><span class="line"><span><em>работать</em></span></span></h2>
+        </header>
+        <div class="process__timeline">
+          <span class="process__line" aria-hidden="true"><span class="process__line-fill"></span></span>
+          <ol class="process__steps">
+            <li class="process__step">
+              <span class="process__number">01</span>
+              <div>
+                <h3 class="process__title">Обсуждение</h3>
+                <p class="process__text">Разбираем задачу в Telegram. Предлагаю решение, называю сроки и стоимость до начала работы.</p>
+              </div>
+            </li>
+            <li class="process__step">
+              <span class="process__number">02</span>
+              <div>
+                <h3 class="process__title">Прототип</h3>
+                <p class="process__text">Показываю дизайн или первую рабочую версию — вы видите продукт до основной разработки.</p>
+              </div>
+            </li>
+            <li class="process__step">
+              <span class="process__number">03</span>
+              <div>
+                <h3 class="process__title">Разработка</h3>
+                <p class="process__text">Пишу код и регулярно показываю прогресс. Правки вносим по ходу, а не в последний день.</p>
+              </div>
+            </li>
+            <li class="process__step">
+              <span class="process__number">04</span>
+              <div>
+                <h3 class="process__title">Запуск и поддержка</h3>
+                <p class="process__text">Разворачиваю на сервере или публикую в сторе, передаю доступы и остаюсь на связи после релиза.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+        <ul class="guarantees">
+          <li data-reveal><b>Цена и сроки до старта</b><span>Фиксируем объём заранее — без сюрпризов в конце.</span></li>
+          <li data-reveal><b>Код и доступы — ваши</b><span>Передаю исходники, сервера и аккаунты целиком.</span></li>
+          <li data-reveal><b>Прогресс на виду</b><span>Регулярно показываю промежуточные версии.</span></li>
+          <li data-reveal><b>Поддержка после релиза</b><span>Помогу с правками и развитием продукта.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="cta" id="contact">
+      <div class="cta__glow" aria-hidden="true"></div>
+      <div class="container cta__inner">
+        <p class="eyebrow">Контакт</p>
+        <h2 class="cta__title">Есть <em>задача?</em></h2>
+        <p class="cta__text">Напишите в Telegram — разберусь, предложу решение и назову сроки.</p>
+        <div class="cta__actions">
+          <a class="button button--huge" href="https://t.me/wyexqq" target="_blank" rel="noopener" data-magnetic="0.35">
+            <svg class="button__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4 3 11l6 2.2M21 4l-3 16-6.5-5.3M21 4 9 13.2m0 0V19l2.5-4.3"/></svg>
+            <span>@wyexqq</span>
+          </a>
+          <button class="button button--ghost copy-handle" type="button" data-copy="@wyexqq"><span>Скопировать ник</span></button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© 2026 wyexqq</span>
+      <span class="footer__note">Этот сайт тоже сделан мной</span>
+      <a href="#top">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <script src="vendor/gsap.min.js"></script>
+  <script src="vendor/ScrollTrigger.min.js"></script>
+  <script src="vendor/lenis.min.js"></script>
+  <script src="particles.js?v=8"></script>
+  <script src="main.js?v=10"></script>
+</body>
+</html>
