@@ -654,10 +654,7 @@ function setupProjectPreview() {
   });
 
   projects.forEach((project) => {
-    const isTelegram = new URL(project.dataset.href).hostname === 't.me';
-
     project.addEventListener('pointerenter', () => {
-      preview.dataset.logo = isTelegram ? 'telegram' : 'github';
       gsap.to(preview, { opacity: 1, scale: 1, duration: 0.3, ease: 'back.out(2)', overwrite: 'auto' });
     });
 
@@ -677,7 +674,7 @@ function setupProjectLinks() {
         return;
       }
 
-      window.open(project.dataset.href, '_blank', 'noopener');
+      window.location.href = project.dataset.href;
     });
   });
 }
@@ -887,8 +884,20 @@ function setupAnimatedPage() {
   setupMagneticButtons();
   setupSpotlights();
 
-  document.fonts.ready.then(() => ScrollTrigger.refresh());
+  document.fonts.ready.then(() => {
+    ScrollTrigger.refresh();
+    scrollToLinkedSection(lenis);
+  });
   playLoader(lenis, () => heroIntro.play());
+}
+
+function scrollToLinkedSection(lenis) {
+  const section = window.location.hash && document.querySelector(window.location.hash);
+  if (!section) {
+    return;
+  }
+
+  lenis.scrollTo(section, { immediate: true, force: true });
 }
 
 function init() {
